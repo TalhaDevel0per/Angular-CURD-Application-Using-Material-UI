@@ -1,0 +1,86 @@
+{
+  "post": [
+    {
+      "id": 1,
+      "title": "json-server",
+      "author": "typicode"
+    }
+  ],
+  "comments": [
+    {
+      "id": 1,
+      "comment": "some comment",
+      "postid": "1"
+    }
+  ],
+  "profile": [
+    {
+      "name": "tpyicode"
+    }
+  ],
+  "employees": [
+    {
+      "id": 1
+    },
+    {
+      "firstname": "talha",
+      "lastname": "ali",
+      "email": "talha@gmail.com",
+      "dob": "2025-12-03T08:00:00.000Z",
+      "gender": "male",
+      "education": "Post-Graduate",
+      "company": "Somewhere",
+      "exp": "2 years",
+      "package": "70",
+      "id": 2
+    },
+    {
+      "firstname": "talha",
+      "lastname": "khan",
+      "email": "talha@gmail.com",
+      "dob": "2005-04-27T07:00:00.000Z",
+      "gender": "male",
+      "education": "InterMediate",
+      "company": "awkum",
+      "exp": "3 years",
+      "package": "23",
+      "id": 3
+    },
+    {
+      "firstname": "asim",
+      "lastname": "ali",
+      "email": "asim@gmail.com",
+      "dob": "2025-12-22T08:00:00.000Z",
+      "gender": "male",
+      "education": "Diploma",
+      "company": "",
+      "exp": "",
+      "package": "",
+      "id": 4
+    },
+    {
+      "firstname": "dd",
+      "lastname": "dd",
+      "email": "dd",
+      "dob": "2025-12-17T08:00:00.000Z",
+      "gender": "male",
+      "education": "Post-Graduate",
+      "company": "fd",
+      "exp": "dss",
+      "package": "fds",
+      "id": 5
+    },
+    {
+      "firstname": "sdfg",
+      "lastname": "dfg",
+      "email": "dfg",
+      "dob": "2025-12-02T08:00:00.000Z",
+      "gender": "male",
+      "education": "Graduate",
+      "company": "df",
+      "exp": "sdsdf",
+      "package": "sdf",
+      "id": 6
+    }
+  ]
+}
